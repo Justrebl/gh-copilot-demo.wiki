@@ -5,5 +5,6 @@ Github Codespaces are isolated VMs provisionned
 
 ## Configure your Github Codespace VM
 
+
 ## Advanced Settings for your DevContainer
-Further details on how to configure a DevContainer can be found here
+Further details on how to configure a DevContainer can be found [here](https://github.com/Justrebl/gh-copilot-demo/wiki/Devcontainers#advanced-settings)
