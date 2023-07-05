@@ -2,7 +2,7 @@
 
 Adding Galleries : 
 <gallery>
-[[Image:Assets/github.png|This is a Github Logo]]
-[[Image:Assets/github2.png|This is another Github Logo]]
-[[Image:Assets/copilot.png|This is a Copilot Logo]]
+File:Assets/github.png|This is a Github Logo
+File:Assets/github2.png|This is another Github Logo
+File:Assets/copilot.png|This is a Copilot Logo
 </gallery
