@@ -1,8 +1,0 @@
-# Wikimedia format 
-
-Adding Galleries : 
-<gallery>
-File:Assets/github.png|This is a Github Logo
-File:Assets/github2.png|This is another Github Logo
-File:Assets/copilot.png|This is a Copilot Logo
-</gallery
