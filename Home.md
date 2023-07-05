@@ -6,6 +6,7 @@ It this Wiki, you will find instructions on the following topics :
 1. [Codespace Setup](https://github.com/Justrebl/gh-copilot-demo/wiki/Codespace-setup)
 1. [Dev Containers](https://github.com/Justrebl/gh-copilot-demo/wiki/Dev-containers)
 1. [Wiki Capabilities](https://github.com/Justrebl/gh-copilot-demo/wiki/Wiki-content)
+1. [Wiki Formats]()
 
 You'll find below the options you have in terms of dev environment setup : 
 ```mermaid
