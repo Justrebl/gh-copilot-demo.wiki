@@ -1,7 +1,7 @@
 Welcome to the gh-copilot-demo wiki!
 
 ```mermaid
-graph TD; 
+flowchart TD; 
     DevContainer-->local["🧑‍💻 Local Setup"];
     DevContainer-->GH["🤖 Github Codespaces"]';
 ```
